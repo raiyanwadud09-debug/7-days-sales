@@ -3,13 +3,14 @@
 using namespace std;
 
 int main()
-{
+
+
+        {
     int sales[7],total;
     cout<<"enter 7 days sales:"<<endl;
     for (int i=0;i<7;i++)
     {   cout<<"Day"<<i+1<<":"<<"taka ";
         cin>>sales[i];
-
         total=total+sales[i];
     }
     cout<<"total salse:"<<"taka "<<total<<endl;
